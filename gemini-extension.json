@@ -1,0 +1,15 @@
+{
+  "name": "woodstitch",
+  "version": "1.0.0",
+  "description": "Blind human listening tests for text-to-speech: vetted US listeners judge your voices or models (preference, MOS, CMOS, human-vs-AI detection) with confidence intervals.",
+  "mcpServers": {
+    "woodstitch": {
+      "httpUrl": "https://api.woodstitch.com/mcp",
+      "oauth": {
+        "enabled": true
+      },
+      "timeout": 60000
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
