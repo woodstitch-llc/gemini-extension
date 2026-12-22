@@ -1,6 +1,6 @@
 {
   "name": "woodstitch",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Blind human listening tests for text-to-speech: vetted US listeners judge your voices or models (preference, MOS, CMOS, human-vs-AI detection) with confidence intervals.",
   "mcpServers": {
     "woodstitch": {
