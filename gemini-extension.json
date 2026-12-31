@@ -1,7 +1,7 @@
 {
   "name": "woodstitch",
-  "version": "1.0.1",
-  "description": "Blind human listening tests for text-to-speech: vetted US listeners judge your voices or models (preference, MOS, CMOS, human-vs-AI detection) with confidence intervals.",
+  "version": "1.1.0",
+  "description": "Free text to speech (TTS) in Gemini CLI: read text aloud, make narration and voiceovers in 92 natural stock voices across 8 languages, get a link to play and download the MP3. Plus blind human listening tests for TTS teams.",
   "mcpServers": {
     "woodstitch": {
       "httpUrl": "https://api.woodstitch.com/mcp",
